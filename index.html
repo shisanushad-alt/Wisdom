@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wisdom of Oracle</title>
+
+<style>
+body{
+font-family: system-ui, sans-serif;
+background: linear-gradient(135deg,#2c3e50,#4ca1af);
+color:white;
+text-align:center;
+padding:30px;
+}
+
+h1{
+margin-bottom:25px;
+}
+
+.card{
+background:white;
+color:#222;
+max-width:600px;
+margin:auto;
+padding:30px;
+border-radius:18px;
+box-shadow:0 10px 30px rgba(0,0,0,0.35);
+text-align:left;
+}
+
+.card h2{
+text-align:center;
+margin-top:0;
+}
+
+button{
+margin-top:25px;
+padding:14px 28px;
+font-size:18px;
+border:none;
+border-radius:12px;
+background:#ffd166;
+cursor:pointer;
+}
+
+button:hover{
+background:#ffe29a;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🔮 Wisdom of Oracle</h1>
+
+<div class="card">
+<h2 id="title">กดปุ่มเพื่อเปิดไพ่</h2>
+<div id="content"></div>
+</div>
+
+<button onclick="drawCard()">สุ่มไพ่</button>
+
+<script src="app.js"></script>
+
+</body>
+</html>
