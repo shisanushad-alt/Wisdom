@@ -1,0 +1,2 @@
+# Wisdom
+Wisdom Oracle Tarot
